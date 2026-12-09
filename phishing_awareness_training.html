@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Awareness Training Module</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 920px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .box {
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      padding: 12px 14px;
+      border-radius: 6px;
+    }
+    .warn {
+      border-left-color: #dc2626;
+      background: #fef2f2;
+    }
+    .quiz-q {
+      margin-bottom: 18px;
+      padding: 14px;
+      background: #f8fafc;
+      border-radius: 8px;
+    }
+    button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    #result {
+      margin-top: 14px;
+      font-weight: bold;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Phishing Awareness Training</h1>
+    <p>Spot Deception, Defend Credentials, and Stay Safe Online</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>1. What Is Phishing &amp; Social Engineering?</h2>
+      <p>
+        Phishing is a social engineering attack where attackers impersonate trusted entities (banks, IT helpdesks, HR, or delivery services) via email, SMS, chat, or fake websites to steal passwords, OTPs, financial data, or install malware.
+      </p>
+      <div class="grid">
+        <div class="box">
+          <strong>Spear Phishing:</strong> Targeted messages tailored to a specific person or role.
+        </div>
+        <div class="box">
+          <strong>Smishing &amp; Vishing:</strong> Attacks via SMS/WhatsApp links or phone/voice calls.
+        </div>
+        <div class="box">
+          <strong>Quishing:</strong> Malicious QR codes leading to credential-harvesting pages.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2. How to Recognize Phishing Emails &amp; Fake Websites</h2>
+      <ul>
+        <li><strong>Spoofed / Lookalike Domains:</strong> Check exact spelling (e.g., <code>micros0ft-support.com</code> instead of <code>microsoft.com</code>).</li>
+        <li><strong>Artificial Urgency or Fear:</strong> Threats like <em>"Account suspended in 24 hours"</em> or <em>"Immediate KYC required"</em>.</li>
+        <li><strong>Mismatched Links:</strong> Hover over links before clicking to inspect the true destination URL.</li>
+        <li><strong>Unusual Login Prompts:</strong> A link asking you to re-enter email, password, or bank PIN outside your normal flow.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Real-World Scenarios</h2>
+      <div class="grid">
+        <div class="box warn">
+          <strong>Scenario A — Fake Bank Alert:</strong> An SMS claims your debit card is blocked and shares a short link asking for internet banking login and OTP. <em>Red Flag:</em> Banks do not ask for credentials/OTPs via unverified links.
+        </div>
+        <div class="box warn">
+          <strong>Scenario B — Fake HR / Invoice File:</strong> An urgent email asks you to open a password-protected <code>.zip</code> or macro document immediately. <em>Red Flag:</em> Unexpected attachments can carry malware.
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>4. Best Practices &amp; Defense Tips</h2>
+      <ul>
+        <li>Enable <strong>Multi-Factor Authentication (MFA)</strong>—prefer authenticator apps or passkeys over SMS OTP.</li>
+        <li>Navigate to sensitive portals via <strong>bookmarks or official apps</strong>, not email/chat links.</li>
+        <li>Verify unusual requests (especially payments or urgent changes) through a <strong>second trusted channel</strong>.</li>
+        <li>Report suspicious emails or messages to your security team or platform immediately.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5. Interactive Knowledge Check</h2>
+      <form id="quizForm">
+        <div class="quiz-q">
+          <p><strong>Q1.</strong> You get an urgent email saying "Password expires today" with a link to <code>login-portal-reset.example</code>. What should you do?</p>
+          <label><input type="radio" name="q1" value="a" /> Click the link and enter your current password quickly</label><br />
+          <label><input type="radio" name="q1" value="b" /> Ignore the link and open your official portal directly to check</label>
+        </div>
+
+        <div class="quiz-q">
+          <p><strong>Q2.</strong> Which practice best protects accounts even if a password is phished?</p>
+          <label><input type="radio" name="q2" value="a" /> Using Multi-Factor Authentication (MFA)</label><br />
+          <label><input type="radio" name="q2" value="b" /> Reusing the same password across sites</label>
+        </div>
+
+        <div class="quiz-q">
+          <p><strong>Q3.</strong> A message asks you to scan a QR code to claim a refund or verify delivery. What is the risk?</p>
+          <label><input type="radio" name="q3" value="a" /> Quishing — the QR code may open a fake site or trigger a malicious action</label><br />
+          <label><input type="radio" name="q3" value="b" /> QR codes can never lead to phishing pages</label>
+        </div>
+
+        <button type="submit">Check Score</button>
+      </form>
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("quizForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const answers = { q1: "b", q2: "a", q3: "a" };
+      let score = 0;
+      for (const key in answers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        if (selected && selected.value === answers[key]) {
+          score++;
+        }
+      }
+      document.getElementById("result").textContent =
+        `Your Score: ${score} / 3 — ${score === 3 ? "Great job spotting phishing red flags!" : "Review the red flags and best practices above."}`;
+    });
+  </script>
+</body>
+</html>

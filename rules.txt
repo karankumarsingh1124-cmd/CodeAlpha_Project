@@ -1,0 +1,3 @@
+RULE_1 | ICMP_PING | Suspicious ICMP Ping activity detected
+RULE_2 | PORT_SCAN | Multiple connection attempts detected
+RULE_3 | HTTP_ADMIN | Access attempt on sensitive /admin path
